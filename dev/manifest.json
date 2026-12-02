@@ -1,0 +1,25 @@
+{
+ "version": "dev-2026.12.01",
+ "built_at": "2026-12-01T16:36:37.953Z",
+ "seed": 20261201,
+ "synthetic": true,
+ "counts": {
+  "recipes": 126,
+  "dishes": 32,
+  "products": 75
+ },
+ "files": [
+  {
+   "name": "products.json",
+   "bytes": 24979
+  },
+  {
+   "name": "dishes.json",
+   "bytes": 9906
+  },
+  {
+   "name": "recipes.json",
+   "bytes": 231356
+  }
+ ]
+}

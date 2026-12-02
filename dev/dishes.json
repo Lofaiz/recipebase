@@ -1,0 +1,544 @@
+[
+ {
+  "key": "borshch",
+  "title": "Борщ",
+  "category": "супы",
+  "variants": [
+   "borshch:1",
+   "borshch:2",
+   "borshch:3"
+  ],
+  "canonical": "borshch:2",
+  "stats": {
+   "count": 3,
+   "min_time": 56,
+   "min_cost": 62.82
+  }
+ },
+ {
+  "key": "shchi",
+  "title": "Щи из свежей капусты",
+  "category": "супы",
+  "variants": [
+   "shchi:1",
+   "shchi:2",
+   "shchi:3",
+   "shchi:4",
+   "shchi:5",
+   "shchi:6"
+  ],
+  "canonical": "shchi:4",
+  "stats": {
+   "count": 6,
+   "min_time": 64,
+   "min_cost": 57.54
+  }
+ },
+ {
+  "key": "chicken_noodle_soup",
+  "title": "Куриный суп с лапшой",
+  "category": "супы",
+  "variants": [
+   "chicken_noodle_soup:1",
+   "chicken_noodle_soup:2"
+  ],
+  "canonical": "chicken_noodle_soup:2",
+  "stats": {
+   "count": 2,
+   "min_time": 36,
+   "min_cost": 26.25
+  }
+ },
+ {
+  "key": "pea_soup",
+  "title": "Гороховый суп",
+  "category": "супы",
+  "variants": [
+   "pea_soup:1",
+   "pea_soup:2"
+  ],
+  "canonical": "pea_soup:1",
+  "stats": {
+   "count": 2,
+   "min_time": 104,
+   "min_cost": 33.48
+  }
+ },
+ {
+  "key": "mushroom_cream_soup",
+  "title": "Грибной крем-суп",
+  "category": "супы",
+  "variants": [
+   "mushroom_cream_soup:1",
+   "mushroom_cream_soup:2",
+   "mushroom_cream_soup:3",
+   "mushroom_cream_soup:4",
+   "mushroom_cream_soup:5",
+   "mushroom_cream_soup:6"
+  ],
+  "canonical": "mushroom_cream_soup:4",
+  "stats": {
+   "count": 6,
+   "min_time": 25,
+   "min_cost": 38.57
+  }
+ },
+ {
+  "key": "pumpkin_cream_soup",
+  "title": "Тыквенный крем-суп",
+  "category": "супы",
+  "variants": [
+   "pumpkin_cream_soup:1",
+   "pumpkin_cream_soup:2",
+   "pumpkin_cream_soup:3",
+   "pumpkin_cream_soup:4"
+  ],
+  "canonical": "pumpkin_cream_soup:4",
+  "stats": {
+   "count": 4,
+   "min_time": 35,
+   "min_cost": 19.31
+  }
+ },
+ {
+  "key": "fish_soup",
+  "title": "Уха",
+  "category": "супы",
+  "variants": [
+   "fish_soup:1",
+   "fish_soup:2",
+   "fish_soup:3"
+  ],
+  "canonical": "fish_soup:2",
+  "stats": {
+   "count": 3,
+   "min_time": 46,
+   "min_cost": 61.95
+  }
+ },
+ {
+  "key": "chicken_cutlets",
+  "title": "Куриные котлеты",
+  "category": "вторые_блюда",
+  "variants": [
+   "chicken_cutlets:1",
+   "chicken_cutlets:2",
+   "chicken_cutlets:3",
+   "chicken_cutlets:4",
+   "chicken_cutlets:5"
+  ],
+  "canonical": "chicken_cutlets:1",
+  "stats": {
+   "count": 5,
+   "min_time": 28,
+   "min_cost": 55.33
+  }
+ },
+ {
+  "key": "plov",
+  "title": "Плов",
+  "category": "вторые_блюда",
+  "variants": [
+   "plov:1",
+   "plov:2"
+  ],
+  "canonical": "plov:2",
+  "stats": {
+   "count": 2,
+   "min_time": 70,
+   "min_cost": 62.26
+  }
+ },
+ {
+  "key": "beef_goulash",
+  "title": "Гуляш из говядины",
+  "category": "вторые_блюда",
+  "variants": [
+   "beef_goulash:1",
+   "beef_goulash:2",
+   "beef_goulash:3",
+   "beef_goulash:4"
+  ],
+  "canonical": "beef_goulash:2",
+  "stats": {
+   "count": 4,
+   "min_time": 82,
+   "min_cost": 62.28
+  }
+ },
+ {
+  "key": "carbonara",
+  "title": "Паста карбонара",
+  "category": "вторые_блюда",
+  "variants": [
+   "carbonara:1",
+   "carbonara:2",
+   "carbonara:3"
+  ],
+  "canonical": "carbonara:3",
+  "stats": {
+   "count": 3,
+   "min_time": 20,
+   "min_cost": 57.21
+  }
+ },
+ {
+  "key": "bolognese",
+  "title": "Паста болоньезе",
+  "category": "вторые_блюда",
+  "variants": [
+   "bolognese:1",
+   "bolognese:2",
+   "bolognese:3",
+   "bolognese:4",
+   "bolognese:5"
+  ],
+  "canonical": "bolognese:2",
+  "stats": {
+   "count": 5,
+   "min_time": 54,
+   "min_cost": 56.04
+  }
+ },
+ {
+  "key": "baked_chicken",
+  "title": "Запечённая курица с картофелем",
+  "category": "вторые_блюда",
+  "variants": [
+   "baked_chicken:1",
+   "baked_chicken:2",
+   "baked_chicken:3",
+   "baked_chicken:4",
+   "baked_chicken:5",
+   "baked_chicken:6"
+  ],
+  "canonical": "baked_chicken:4",
+  "stats": {
+   "count": 6,
+   "min_time": 83,
+   "min_cost": 47.6
+  }
+ },
+ {
+  "key": "vegetable_stew",
+  "title": "Овощное рагу",
+  "category": "вторые_блюда",
+  "variants": [
+   "vegetable_stew:1",
+   "vegetable_stew:2",
+   "vegetable_stew:3",
+   "vegetable_stew:4",
+   "vegetable_stew:5"
+  ],
+  "canonical": "vegetable_stew:5",
+  "stats": {
+   "count": 5,
+   "min_time": 34,
+   "min_cost": 25.83
+  }
+ },
+ {
+  "key": "buckwheat_mushrooms",
+  "title": "Гречка с грибами и луком",
+  "category": "вторые_блюда",
+  "variants": [
+   "buckwheat_mushrooms:1",
+   "buckwheat_mushrooms:2",
+   "buckwheat_mushrooms:3",
+   "buckwheat_mushrooms:4",
+   "buckwheat_mushrooms:5",
+   "buckwheat_mushrooms:6"
+  ],
+  "canonical": "buckwheat_mushrooms:2",
+  "stats": {
+   "count": 6,
+   "min_time": 27,
+   "min_cost": 21.48
+  }
+ },
+ {
+  "key": "olivier",
+  "title": "Оливье",
+  "category": "салаты",
+  "variants": [
+   "olivier:1",
+   "olivier:2",
+   "olivier:3",
+   "olivier:4"
+  ],
+  "canonical": "olivier:4",
+  "stats": {
+   "count": 4,
+   "min_time": 43,
+   "min_cost": 59.38
+  }
+ },
+ {
+  "key": "caesar",
+  "title": "Цезарь",
+  "category": "салаты",
+  "variants": [
+   "caesar:1",
+   "caesar:2"
+  ],
+  "canonical": "caesar:2",
+  "stats": {
+   "count": 2,
+   "min_time": 31,
+   "min_cost": 82.15
+  }
+ },
+ {
+  "key": "greek_salad",
+  "title": "Греческий салат",
+  "category": "салаты",
+  "variants": [
+   "greek_salad:1",
+   "greek_salad:2",
+   "greek_salad:3",
+   "greek_salad:4",
+   "greek_salad:5"
+  ],
+  "canonical": "greek_salad:2",
+  "stats": {
+   "count": 5,
+   "min_time": 10,
+   "min_cost": 54.03
+  }
+ },
+ {
+  "key": "vinaigrette",
+  "title": "Винегрет",
+  "category": "салаты",
+  "variants": [
+   "vinaigrette:1",
+   "vinaigrette:2",
+   "vinaigrette:3",
+   "vinaigrette:4",
+   "vinaigrette:5"
+  ],
+  "canonical": "vinaigrette:2",
+  "stats": {
+   "count": 5,
+   "min_time": 47,
+   "min_cost": 26.01
+  }
+ },
+ {
+  "key": "fresh_veg_salad",
+  "title": "Салат из свежих овощей",
+  "category": "салаты",
+  "variants": [
+   "fresh_veg_salad:1",
+   "fresh_veg_salad:2",
+   "fresh_veg_salad:3"
+  ],
+  "canonical": "fresh_veg_salad:1",
+  "stats": {
+   "count": 3,
+   "min_time": 10,
+   "min_cost": 29.9
+  }
+ },
+ {
+  "key": "crab_salad",
+  "title": "Крабовый салат",
+  "category": "салаты",
+  "variants": [
+   "crab_salad:1",
+   "crab_salad:2",
+   "crab_salad:3",
+   "crab_salad:4"
+  ],
+  "canonical": "crab_salad:1",
+  "stats": {
+   "count": 4,
+   "min_time": 21,
+   "min_cost": 35.85
+  }
+ },
+ {
+  "key": "herring_fur_coat",
+  "title": "Селёдка под шубой",
+  "category": "салаты",
+  "variants": [
+   "herring_fur_coat:1",
+   "herring_fur_coat:2"
+  ],
+  "canonical": "herring_fur_coat:1",
+  "stats": {
+   "count": 2,
+   "min_time": 60,
+   "min_cost": 40.33
+  }
+ },
+ {
+  "key": "caprese",
+  "title": "Капрезе",
+  "category": "салаты",
+  "variants": [
+   "caprese:1",
+   "caprese:2"
+  ],
+  "canonical": "caprese:2",
+  "stats": {
+   "count": 2,
+   "min_time": 13,
+   "min_cost": 83.92
+  }
+ },
+ {
+  "key": "charlotte",
+  "title": "Шарлотка",
+  "category": "десерты",
+  "variants": [
+   "charlotte:1",
+   "charlotte:2",
+   "charlotte:3",
+   "charlotte:4",
+   "charlotte:5"
+  ],
+  "canonical": "charlotte:4",
+  "stats": {
+   "count": 5,
+   "min_time": 41,
+   "min_cost": 19.55
+  }
+ },
+ {
+  "key": "syrniki",
+  "title": "Сырники",
+  "category": "десерты",
+  "variants": [
+   "syrniki:1",
+   "syrniki:2",
+   "syrniki:3",
+   "syrniki:4",
+   "syrniki:5",
+   "syrniki:6"
+  ],
+  "canonical": "syrniki:5",
+  "stats": {
+   "count": 6,
+   "min_time": 22,
+   "min_cost": 44.32
+  }
+ },
+ {
+  "key": "pancakes",
+  "title": "Блины",
+  "category": "десерты",
+  "variants": [
+   "pancakes:1",
+   "pancakes:2"
+  ],
+  "canonical": "pancakes:1",
+  "stats": {
+   "count": 2,
+   "min_time": 35,
+   "min_cost": 29.83
+  }
+ },
+ {
+  "key": "cottage_casserole",
+  "title": "Творожная запеканка",
+  "category": "десерты",
+  "variants": [
+   "cottage_casserole:1",
+   "cottage_casserole:2",
+   "cottage_casserole:3",
+   "cottage_casserole:4"
+  ],
+  "canonical": "cottage_casserole:2",
+  "stats": {
+   "count": 4,
+   "min_time": 45,
+   "min_cost": 45.75
+  }
+ },
+ {
+  "key": "chocolate_cake",
+  "title": "Шоколадный кекс",
+  "category": "десерты",
+  "variants": [
+   "chocolate_cake:1",
+   "chocolate_cake:2"
+  ],
+  "canonical": "chocolate_cake:2",
+  "stats": {
+   "count": 2,
+   "min_time": 62,
+   "min_cost": 48.61
+  }
+ },
+ {
+  "key": "oat_cookies",
+  "title": "Овсяное печенье",
+  "category": "десерты",
+  "variants": [
+   "oat_cookies:1",
+   "oat_cookies:2",
+   "oat_cookies:3",
+   "oat_cookies:4",
+   "oat_cookies:5",
+   "oat_cookies:6"
+  ],
+  "canonical": "oat_cookies:1",
+  "stats": {
+   "count": 6,
+   "min_time": 26,
+   "min_cost": 32.64
+  }
+ },
+ {
+  "key": "omelet",
+  "title": "Омлет",
+  "category": "завтраки",
+  "variants": [
+   "omelet:1",
+   "omelet:2",
+   "omelet:3",
+   "omelet:4",
+   "omelet:5"
+  ],
+  "canonical": "omelet:2",
+  "stats": {
+   "count": 5,
+   "min_time": 17,
+   "min_cost": 16.15
+  }
+ },
+ {
+  "key": "oatmeal_porridge",
+  "title": "Овсяная каша",
+  "category": "завтраки",
+  "variants": [
+   "oatmeal_porridge:1",
+   "oatmeal_porridge:2",
+   "oatmeal_porridge:3",
+   "oatmeal_porridge:4",
+   "oatmeal_porridge:5"
+  ],
+  "canonical": "oatmeal_porridge:5",
+  "stats": {
+   "count": 5,
+   "min_time": 9,
+   "min_cost": 10.74
+  }
+ },
+ {
+  "key": "eggs_bacon",
+  "title": "Яичница с беконом",
+  "category": "завтраки",
+  "variants": [
+   "eggs_bacon:1",
+   "eggs_bacon:2"
+  ],
+  "canonical": "eggs_bacon:2",
+  "stats": {
+   "count": 2,
+   "min_time": 13,
+   "min_cost": 40.31
+  }
+ }
+]

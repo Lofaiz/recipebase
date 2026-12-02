@@ -1,0 +1,1434 @@
+[
+ {
+  "id": "salt",
+  "name": "Соль",
+  "category": "spices",
+  "synonyms": [
+   "соль",
+   "соли",
+   "соль поваренная",
+   "salt"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 20,
+   "max": 40,
+   "updated": "2026-12"
+  },
+  "pantry": true
+ },
+ {
+  "id": "pepper_black",
+  "name": "Перец чёрный молотый",
+  "category": "spices",
+  "synonyms": [
+   "перец",
+   "перец чёрный",
+   "перец черный",
+   "черный перец",
+   "pepper",
+   "black pepper"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 900,
+   "max": 1400,
+   "updated": "2026-12"
+  },
+  "pantry": true
+ },
+ {
+  "id": "sugar",
+  "name": "Сахар",
+  "category": "grocery",
+  "synonyms": [
+   "сахар",
+   "сахарный песок",
+   "песок сахарный",
+   "sugar"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 60,
+   "max": 100,
+   "updated": "2026-12"
+  },
+  "pantry": true
+ },
+ {
+  "id": "sunflower_oil",
+  "name": "Масло подсолнечное",
+  "category": "grocery",
+  "synonyms": [
+   "масло",
+   "масло растительное",
+   "растительное масло",
+   "подсолнечное масло",
+   "sunflower oil"
+  ],
+  "base_unit": "ml",
+  "price": {
+   "unit": "l",
+   "min": 110,
+   "max": 170,
+   "updated": "2026-12"
+  },
+  "pantry": true
+ },
+ {
+  "id": "flour",
+  "name": "Мука пшеничная",
+  "category": "grocery",
+  "synonyms": [
+   "мука",
+   "мука пшеничная",
+   "пшеничная мука",
+   "flour"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 55,
+   "max": 95,
+   "updated": "2026-12"
+  },
+  "pantry": true
+ },
+ {
+  "id": "water",
+  "name": "Вода",
+  "category": "grocery",
+  "synonyms": [
+   "вода",
+   "вода питьевая",
+   "water"
+  ],
+  "base_unit": "ml",
+  "price": {
+   "unit": "l",
+   "min": 1,
+   "max": 3,
+   "updated": "2026-12"
+  },
+  "pantry": true
+ },
+ {
+  "id": "bay_leaf",
+  "name": "Лавровый лист",
+  "category": "spices",
+  "synonyms": [
+   "лавровый лист",
+   "лаврушка",
+   "лавровый лист сухой",
+   "bay leaf"
+  ],
+  "base_unit": "piece",
+  "price": {
+   "unit": "piece",
+   "min": 0.5,
+   "max": 1,
+   "updated": "2026-12"
+  },
+  "pantry": true
+ },
+ {
+  "id": "vinegar",
+  "name": "Уксус столовый 9%",
+  "category": "grocery",
+  "synonyms": [
+   "уксус",
+   "уксус столовый",
+   "уксус 9%",
+   "vinegar"
+  ],
+  "base_unit": "ml",
+  "price": {
+   "unit": "l",
+   "min": 60,
+   "max": 110,
+   "updated": "2026-12"
+  },
+  "pantry": true
+ },
+ {
+  "id": "chicken_breast",
+  "name": "Куриная грудка",
+  "category": "poultry",
+  "synonyms": [
+   "курица",
+   "куриное филе",
+   "филе куриное",
+   "грудка куриная",
+   "куриная грудка",
+   "chicken breast"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 450,
+   "max": 700,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "chicken_thigh",
+  "name": "Куриное бедро",
+  "category": "poultry",
+  "synonyms": [
+   "куриное бедро",
+   "бедра куриные",
+   "бёдра куриные",
+   "окорочок",
+   "окорочка",
+   "chicken thigh"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 300,
+   "max": 450,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "whole_chicken",
+  "name": "Курица",
+  "category": "poultry",
+  "synonyms": [
+   "курица",
+   "тушка куриная",
+   "курица целиком",
+   "цыпленок",
+   "цыплёнок",
+   "whole chicken"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 250,
+   "max": 380,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "beef",
+  "name": "Говядина",
+  "category": "meat",
+  "synonyms": [
+   "говядина",
+   "говяжье мясо",
+   "мясо говяжье",
+   "beef"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 700,
+   "max": 1100,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "ground_beef",
+  "name": "Фарш говяжий",
+  "category": "meat",
+  "synonyms": [
+   "фарш",
+   "фарш говяжий",
+   "говяжий фарш",
+   "мясной фарш",
+   "ground beef"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 500,
+   "max": 800,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "pork",
+  "name": "Свинина",
+  "category": "meat",
+  "synonyms": [
+   "свинина",
+   "свиное мясо",
+   "мясо свиное",
+   "pork"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 450,
+   "max": 700,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "bacon",
+  "name": "Бекон",
+  "category": "meat",
+  "synonyms": [
+   "бекон",
+   "бекон сырокопчёный",
+   "грудинка копченая",
+   "bacon"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 900,
+   "max": 1400,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "sausages",
+  "name": "Сосиски",
+  "category": "sausages",
+  "synonyms": [
+   "сосиски",
+   "сосиска",
+   "сардельки",
+   "sausages"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 400,
+   "max": 600,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "cod",
+  "name": "Треска",
+  "category": "fish",
+  "synonyms": [
+   "треска",
+   "филе трески",
+   "треска филе",
+   "cod"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 600,
+   "max": 950,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "herring",
+  "name": "Сельдь солёная",
+  "category": "fish",
+  "synonyms": [
+   "сельдь",
+   "селёдка",
+   "селедка",
+   "сельдь слабосоленая",
+   "herring"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 350,
+   "max": 550,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "crab_sticks",
+  "name": "Крабовые палочки",
+  "category": "seafood",
+  "synonyms": [
+   "крабовые палочки",
+   "крабовое мясо",
+   "крабовые палочки охлажденные",
+   "crab sticks"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 300,
+   "max": 500,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "eggs",
+  "name": "Яйца куриные",
+  "category": "eggs",
+  "synonyms": [
+   "яйца",
+   "яйцо",
+   "яйцо куриное",
+   "яйца куриные",
+   "egg"
+  ],
+  "base_unit": "piece",
+  "price": {
+   "unit": "piece",
+   "min": 12,
+   "max": 18,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "potato",
+  "name": "Картофель",
+  "category": "veg",
+  "synonyms": [
+   "картофель",
+   "картошка",
+   "картофель свежий",
+   "potato"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 40,
+   "max": 80,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "carrot",
+  "name": "Морковь",
+  "category": "veg",
+  "synonyms": [
+   "морковь",
+   "морковка",
+   "морковь свежая",
+   "carrot"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 60,
+   "max": 120,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "onion",
+  "name": "Лук репчатый",
+  "category": "veg",
+  "synonyms": [
+   "лук",
+   "лук репчатый",
+   "репчатый лук",
+   "луковица",
+   "onion"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 50,
+   "max": 100,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "beet",
+  "name": "Свёкла",
+  "category": "veg",
+  "synonyms": [
+   "свёкла",
+   "свекла",
+   "свекла столовая",
+   "beet"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 60,
+   "max": 120,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "white_cabbage",
+  "name": "Капуста белокочанная",
+  "category": "veg",
+  "synonyms": [
+   "капуста",
+   "капуста белокочанная",
+   "белокочанная капуста",
+   "cabbage"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 40,
+   "max": 80,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "zucchini",
+  "name": "Кабачок",
+  "category": "veg",
+  "synonyms": [
+   "кабачок",
+   "кабачки",
+   "цукини",
+   "zucchini"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 100,
+   "max": 180,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "eggplant",
+  "name": "Баклажан",
+  "category": "veg",
+  "synonyms": [
+   "баклажан",
+   "баклажаны",
+   "синенькие",
+   "eggplant"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 120,
+   "max": 200,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "bell_pepper",
+  "name": "Перец болгарский",
+  "category": "veg",
+  "synonyms": [
+   "перец болгарский",
+   "болгарский перец",
+   "перец сладкий",
+   "сладкий перец",
+   "bell pepper"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 180,
+   "max": 300,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "tomato",
+  "name": "Помидор",
+  "category": "veg",
+  "synonyms": [
+   "помидор",
+   "помидоры",
+   "томат",
+   "томаты",
+   "tomato"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 150,
+   "max": 280,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "cucumber",
+  "name": "Огурец",
+  "category": "veg",
+  "synonyms": [
+   "огурец",
+   "огурцы",
+   "огурец свежий",
+   "cucumber"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 120,
+   "max": 220,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "pumpkin",
+  "name": "Тыква",
+  "category": "veg",
+  "synonyms": [
+   "тыква",
+   "тыква свежая",
+   "pumpkin"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 80,
+   "max": 160,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "garlic",
+  "name": "Чеснок",
+  "category": "veg",
+  "synonyms": [
+   "чеснок",
+   "чеснок свежий",
+   "зубчик чеснока",
+   "garlic"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 250,
+   "max": 400,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "mushrooms",
+  "name": "Шампиньоны",
+  "category": "veg",
+  "synonyms": [
+   "шампиньоны",
+   "шампиньон",
+   "грибы",
+   "грибы свежие",
+   "mushroom"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 350,
+   "max": 550,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "green_peas_frozen",
+  "name": "Горошек зелёный замороженный",
+  "category": "veg",
+  "synonyms": [
+   "горошек",
+   "горошек зелёный",
+   "зелёный горошек",
+   "green peas"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 200,
+   "max": 350,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "tomato_paste",
+  "name": "Томатная паста",
+  "category": "grocery",
+  "synonyms": [
+   "томатная паста",
+   "паста томатная",
+   "томатное пюре",
+   "tomato paste"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 300,
+   "max": 500,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "canned_tomatoes",
+  "name": "Томаты в собственном соку",
+  "category": "grocery",
+  "synonyms": [
+   "томаты в собственном соку",
+   "томаты консервированные",
+   "помидоры консервированные",
+   "canned tomatoes"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 200,
+   "max": 350,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "pickles",
+  "name": "Огурцы солёные",
+  "category": "grocery",
+  "synonyms": [
+   "огурцы солёные",
+   "солёные огурцы",
+   "огурцы маринованные",
+   "маринованные огурцы",
+   "pickles"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 300,
+   "max": 500,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "dill",
+  "name": "Укроп",
+  "category": "greens",
+  "synonyms": [
+   "укроп",
+   "укроп свежий",
+   "dill"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 800,
+   "max": 1500,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "parsley",
+  "name": "Петрушка",
+  "category": "greens",
+  "synonyms": [
+   "петрушка",
+   "петрушка свежая",
+   "зелень петрушки",
+   "parsley"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 700,
+   "max": 1200,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "green_onion",
+  "name": "Лук зелёный",
+  "category": "greens",
+  "synonyms": [
+   "лук зелёный",
+   "зелёный лук",
+   "перья лука",
+   "green onion"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 500,
+   "max": 900,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "lettuce",
+  "name": "Салат листовой",
+  "category": "greens",
+  "synonyms": [
+   "салат",
+   "салат листовой",
+   "листья салата",
+   "латук",
+   "lettuce"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 700,
+   "max": 1200,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "basil",
+  "name": "Базилик",
+  "category": "greens",
+  "synonyms": [
+   "базилик",
+   "базилик свежий",
+   "basil"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 900,
+   "max": 1600,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "milk",
+  "name": "Молоко",
+  "category": "dairy",
+  "synonyms": [
+   "молоко",
+   "молоко коровье",
+   "milk"
+  ],
+  "base_unit": "ml",
+  "price": {
+   "unit": "l",
+   "min": 80,
+   "max": 140,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "cream",
+  "name": "Сливки 20%",
+  "category": "dairy",
+  "synonyms": [
+   "сливки",
+   "сливки 20%",
+   "сливки питьевые",
+   "cream"
+  ],
+  "base_unit": "ml",
+  "price": {
+   "unit": "l",
+   "min": 250,
+   "max": 450,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "sour_cream",
+  "name": "Сметана",
+  "category": "dairy",
+  "synonyms": [
+   "сметана",
+   "сметана 20%",
+   "sour cream"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 250,
+   "max": 400,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "cottage_cheese",
+  "name": "Творог",
+  "category": "dairy",
+  "synonyms": [
+   "творог",
+   "творог 5%",
+   "cottage cheese"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 350,
+   "max": 600,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "cheese",
+  "name": "Сыр твёрдый",
+  "category": "dairy",
+  "synonyms": [
+   "сыр",
+   "сыр твёрдый",
+   "твёрдый сыр",
+   "сыр российский",
+   "cheese"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 700,
+   "max": 1100,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "mozzarella",
+  "name": "Моцарелла",
+  "category": "dairy",
+  "synonyms": [
+   "моцарелла",
+   "сыр моцарелла",
+   "mozzarella"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 800,
+   "max": 1300,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "feta",
+  "name": "Фета",
+  "category": "dairy",
+  "synonyms": [
+   "фета",
+   "сыр фета",
+   "сыр фетакса",
+   "feta"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 900,
+   "max": 1400,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "parmesan",
+  "name": "Пармезан",
+  "category": "dairy",
+  "synonyms": [
+   "пармезан",
+   "сыр пармезан",
+   "parmesan"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 1500,
+   "max": 2500,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "butter",
+  "name": "Масло сливочное",
+  "category": "dairy",
+  "synonyms": [
+   "масло сливочное",
+   "сливочное масло",
+   "butter"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 800,
+   "max": 1200,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "mayonnaise",
+  "name": "Майонез",
+  "category": "grocery",
+  "synonyms": [
+   "майонез",
+   "майонез провансаль",
+   "mayonnaise"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 250,
+   "max": 450,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "rice",
+  "name": "Рис",
+  "category": "grains",
+  "synonyms": [
+   "рис",
+   "рис круглозерный",
+   "рис длиннозерный",
+   "rice"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 100,
+   "max": 200,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "buckwheat",
+  "name": "Гречка",
+  "category": "grains",
+  "synonyms": [
+   "гречка",
+   "гречневая крупа",
+   "крупа гречневая",
+   "buckwheat"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 120,
+   "max": 220,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "pasta",
+  "name": "Макароны",
+  "category": "grains",
+  "synonyms": [
+   "макароны",
+   "паста",
+   "спагетти",
+   "pasta"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 100,
+   "max": 200,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "vermicelli",
+  "name": "Вермишель",
+  "category": "grains",
+  "synonyms": [
+   "вермишель",
+   "лапша",
+   "лапша домашняя",
+   "noodles"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 100,
+   "max": 200,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "oatmeal",
+  "name": "Овсяные хлопья",
+  "category": "grains",
+  "synonyms": [
+   "овсянка",
+   "овсяные хлопья",
+   "хлопья овсяные",
+   "геркулес",
+   "oatmeal"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 150,
+   "max": 300,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "peas_dried",
+  "name": "Горох колотый",
+  "category": "grains",
+  "synonyms": [
+   "горох",
+   "горох колотый",
+   "горох сухой",
+   "peas"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 80,
+   "max": 150,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "canned_peas",
+  "name": "Горошек консервированный",
+  "category": "grains",
+  "synonyms": [
+   "горошек консервированный",
+   "консервированный горошек",
+   "зеленый горошек консервированный",
+   "canned peas"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 200,
+   "max": 350,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "canned_corn",
+  "name": "Кукуруза консервированная",
+  "category": "grains",
+  "synonyms": [
+   "кукуруза",
+   "кукуруза консервированная",
+   "консервированная кукуруза",
+   "corn"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 200,
+   "max": 350,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "bread",
+  "name": "Хлеб белый",
+  "category": "grocery",
+  "synonyms": [
+   "хлеб",
+   "хлеб белый",
+   "белый хлеб",
+   "батон",
+   "bread"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 80,
+   "max": 150,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "croutons",
+  "name": "Сухарики",
+  "category": "grocery",
+  "synonyms": [
+   "сухарики",
+   "гренки",
+   "сухари",
+   "croutons"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 400,
+   "max": 700,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "honey",
+  "name": "Мёд",
+  "category": "grocery",
+  "synonyms": [
+   "мёд",
+   "мед",
+   "мед цветочный",
+   "honey"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 400,
+   "max": 700,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "chocolate",
+  "name": "Шоколад тёмный",
+  "category": "misc",
+  "synonyms": [
+   "шоколад",
+   "шоколад тёмный",
+   "тёмный шоколад",
+   "шоколад горький",
+   "chocolate"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 900,
+   "max": 1500,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "cocoa",
+  "name": "Какао-порошок",
+  "category": "misc",
+  "synonyms": [
+   "какао",
+   "какао-порошок",
+   "какао порошок",
+   "cocoa"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 600,
+   "max": 900,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "cinnamon",
+  "name": "Корица молотая",
+  "category": "spices",
+  "synonyms": [
+   "корица",
+   "корица молотая",
+   "cinnamon"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 500,
+   "max": 900,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "vanillin",
+  "name": "Ванилин",
+  "category": "spices",
+  "synonyms": [
+   "ванилин",
+   "ванильный сахар",
+   "сахар ванильный",
+   "vanillin"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 300,
+   "max": 600,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "baking_powder",
+  "name": "Разрыхлитель",
+  "category": "grocery",
+  "synonyms": [
+   "разрыхлитель",
+   "разрыхлитель теста",
+   "baking powder"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 400,
+   "max": 700,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "apple",
+  "name": "Яблоко",
+  "category": "fruit",
+  "synonyms": [
+   "яблоко",
+   "яблоки",
+   "яблоко свежее",
+   "apple"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 100,
+   "max": 200,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "banana",
+  "name": "Банан",
+  "category": "fruit",
+  "synonyms": [
+   "банан",
+   "бананы",
+   "banana"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 120,
+   "max": 200,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "lemon",
+  "name": "Лимон",
+  "category": "fruit",
+  "synonyms": [
+   "лимон",
+   "лимоны",
+   "lemon"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 150,
+   "max": 250,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "berries",
+  "name": "Ягоды замороженные",
+  "category": "fruit",
+  "synonyms": [
+   "ягоды",
+   "ягоды замороженные",
+   "ягодная смесь",
+   "berries"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 400,
+   "max": 700,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "dried_fruits",
+  "name": "Сухофрукты",
+  "category": "fruit",
+  "synonyms": [
+   "сухофрукты",
+   "изюм",
+   "курага",
+   "чернослив",
+   "dried fruits"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 400,
+   "max": 800,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "sauerkraut",
+  "name": "Капуста квашеная",
+  "category": "grocery",
+  "synonyms": [
+   "капуста квашеная",
+   "квашеная капуста",
+   "sauerkraut"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 150,
+   "max": 300,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ },
+ {
+  "id": "olives",
+  "name": "Оливки",
+  "category": "grocery",
+  "synonyms": [
+   "оливки",
+   "маслины",
+   "оливки без косточки",
+   "olives"
+  ],
+  "base_unit": "g",
+  "price": {
+   "unit": "kg",
+   "min": 500,
+   "max": 900,
+   "updated": "2026-12"
+  },
+  "pantry": false
+ }
+]

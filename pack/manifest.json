@@ -1,0 +1,437 @@
+{
+ "version": "2026.12.01.212826",
+ "built_at": "2026-12-01T21:28:46+00:00",
+ "counts": {
+  "recipes": 30377,
+  "dishes": 9265,
+  "products": 358
+ },
+ "files": [
+  {
+   "name": "products.json",
+   "bytes": 95745,
+   "compressed_bytes": 95745,
+   "sha256": "1db1b4da7e7b11644d51d7677fd4eef348300df0ef8579728ac01ec359791c9c"
+  },
+  {
+   "name": "dishes.json",
+   "bytes": 2668545,
+   "compressed_bytes": 2668545,
+   "sha256": "818b7d8ff81da54cb34af9ddaaf57b43a3bb0ac10868c4ed02c1d9c5723d16b3"
+  },
+  {
+   "name": "knowledge.json",
+   "bytes": 277652,
+   "compressed_bytes": 277652,
+   "sha256": "d5762ae1df56c5bb9db02e435e12c1ceb6600e21f89b098e1b5f597d6495935e"
+  },
+  {
+   "name": "recipes/index_000.json.gz",
+   "bytes": 1733268,
+   "compressed_bytes": 267754,
+   "sha256": "dd2d7985086981f6e79adcaab235b809b8a84c016e5a0888162401d48a709f04"
+  },
+  {
+   "name": "recipes/index_001.json.gz",
+   "bytes": 1715455,
+   "compressed_bytes": 256894,
+   "sha256": "11a725fd2d3a05771c7e88514944eb9fb0168a9f84ca427d5e7f4168ca570a09"
+  },
+  {
+   "name": "recipes/index_002.json.gz",
+   "bytes": 1711129,
+   "compressed_bytes": 254034,
+   "sha256": "e9c50c04a9e2eb515be162cfdd121793ce7c6fc2a76767b2484407f206808a69"
+  },
+  {
+   "name": "recipes/index_003.json.gz",
+   "bytes": 1699026,
+   "compressed_bytes": 255640,
+   "sha256": "581a7e57492c5eac997a609642c3f757630094bf00843c82ca52f4e64ccb3ea7"
+  },
+  {
+   "name": "recipes/index_004.json.gz",
+   "bytes": 1714153,
+   "compressed_bytes": 257948,
+   "sha256": "f9bd9e06494cd28b5887cc5d0b4ba1c991c64902a7224d22fb1b5efc64e63c15"
+  },
+  {
+   "name": "recipes/index_005.json.gz",
+   "bytes": 1757172,
+   "compressed_bytes": 264697,
+   "sha256": "5c237888bc9ae074d00b73da1465d602ea60a409696f8b3ccb61d1202c8421f7"
+  },
+  {
+   "name": "recipes/index_006.json.gz",
+   "bytes": 126817,
+   "compressed_bytes": 19797,
+   "sha256": "50a27bdd8f912837a983f0933de368d97d711983ce3d344331da2ba6433b7ba5"
+  },
+  {
+   "name": "recipes/steps_000.json.gz",
+   "bytes": 1751467,
+   "compressed_bytes": 343158,
+   "sha256": "ceb0e51337cb9f4abf11278e27d953d42c15393f595aa656bd116ca99331afd2"
+  },
+  {
+   "name": "recipes/steps_001.json.gz",
+   "bytes": 1720764,
+   "compressed_bytes": 349867,
+   "sha256": "d74b9de768ce8fdd119c65fb7de4fed9cc218574ddd90d25bae977511d5ec2e2"
+  },
+  {
+   "name": "recipes/steps_002.json.gz",
+   "bytes": 1744026,
+   "compressed_bytes": 355858,
+   "sha256": "42d1431a6ed165cf9f23c124f91bb8fc0a4a47d3a00095e0c58e56de76ec7d43"
+  },
+  {
+   "name": "recipes/steps_003.json.gz",
+   "bytes": 1708852,
+   "compressed_bytes": 336963,
+   "sha256": "f058c2cfa0ab30310de3a927025745843f35fdeda5a41bec89e721212ce852fd"
+  },
+  {
+   "name": "recipes/steps_004.json.gz",
+   "bytes": 1741285,
+   "compressed_bytes": 343277,
+   "sha256": "028852b4afdd0b1852505fe89cb5c0416b54ee763faab3f81d6cb734c37a22e8"
+  },
+  {
+   "name": "recipes/steps_005.json.gz",
+   "bytes": 1682479,
+   "compressed_bytes": 333208,
+   "sha256": "41de62d9f4128b71caa50b3f63546ec2bff45ea10db3819ce91ecad40c12836c"
+  },
+  {
+   "name": "recipes/steps_006.json.gz",
+   "bytes": 1659057,
+   "compressed_bytes": 328372,
+   "sha256": "1c5fbbe896bbb96c073758e549f9ac1856f7638f7e14cf96a71f571d43fca31c"
+  },
+  {
+   "name": "recipes/steps_007.json.gz",
+   "bytes": 1571740,
+   "compressed_bytes": 308249,
+   "sha256": "1aefc8f2e4d88e5964655fa642e5c9bdb1062b71c48dab4157ac4fbf4bbdfae9"
+  },
+  {
+   "name": "recipes/steps_008.json.gz",
+   "bytes": 1511125,
+   "compressed_bytes": 291997,
+   "sha256": "c9623e354892cf5970bc92bc441359607868cf569d1a6e1ea3ee4a44d72df711"
+  },
+  {
+   "name": "recipes/steps_009.json.gz",
+   "bytes": 1529648,
+   "compressed_bytes": 300741,
+   "sha256": "80b5d0cca4525232937100eda13f160cc46deb7885f1476a7e1c6631e04286d0"
+  },
+  {
+   "name": "recipes/steps_010.json.gz",
+   "bytes": 1555129,
+   "compressed_bytes": 310969,
+   "sha256": "0eea53fec5bf6a92c41567cd050d99f886e3466d241aac3ede17a4f42f26e7bc"
+  },
+  {
+   "name": "recipes/steps_011.json.gz",
+   "bytes": 1514445,
+   "compressed_bytes": 302533,
+   "sha256": "c06978f448872a8e1d246f44170dbbffc59627d246b9e6d6767e68bdc47cbe3c"
+  },
+  {
+   "name": "recipes/steps_012.json.gz",
+   "bytes": 1535597,
+   "compressed_bytes": 304730,
+   "sha256": "407cbd9f1a2c7b5879aa11c17d6fb8cf39ab8eb0f8752de49f85a28f58b392d9"
+  },
+  {
+   "name": "recipes/steps_013.json.gz",
+   "bytes": 1690525,
+   "compressed_bytes": 342451,
+   "sha256": "0fa4c23a03ed4cc8ce2ada08155cfb28bc65f967e8516a2b27293925120b041a"
+  },
+  {
+   "name": "recipes/steps_014.json.gz",
+   "bytes": 1714957,
+   "compressed_bytes": 359291,
+   "sha256": "4abff536c6e3d1d82209881244bd662130e640b0bda263ffe59ad94d784a11e6"
+  },
+  {
+   "name": "recipes/steps_015.json.gz",
+   "bytes": 1718474,
+   "compressed_bytes": 349545,
+   "sha256": "322594a3deb576d533f94ecee231e74d812dcbdfbb61e7f29af0ec6cb9ebd531"
+  },
+  {
+   "name": "recipes/steps_016.json.gz",
+   "bytes": 1852103,
+   "compressed_bytes": 385682,
+   "sha256": "f40030ae118c67721d0374d9ee1b07e0a44bf14a01e1c5121b29885ee1ae00ab"
+  },
+  {
+   "name": "recipes/steps_017.json.gz",
+   "bytes": 1758833,
+   "compressed_bytes": 362460,
+   "sha256": "68b77b5cb23cfdddc7704740300709751366a0425a9bdba6e3ebc9553c20ca7e"
+  },
+  {
+   "name": "recipes/steps_018.json.gz",
+   "bytes": 1729236,
+   "compressed_bytes": 356323,
+   "sha256": "a1696a9aadb2ca6d22c57fa05270c939418b0b133d45124934bc05662570f505"
+  },
+  {
+   "name": "recipes/steps_019.json.gz",
+   "bytes": 1835804,
+   "compressed_bytes": 383794,
+   "sha256": "dd1d646a170c0ad38aba4a79d8298cc0492ff6a89285dd54ee7c8d7d72183703"
+  },
+  {
+   "name": "recipes/steps_020.json.gz",
+   "bytes": 1777620,
+   "compressed_bytes": 371161,
+   "sha256": "22f0913276ca3d9bdbc1e4c67815848be0b394c5d4ea1d605dab7ba9c05ba011"
+  },
+  {
+   "name": "recipes/steps_021.json.gz",
+   "bytes": 1843550,
+   "compressed_bytes": 388894,
+   "sha256": "f26c4d77206eef9190203ff4abff9a574b42132b12522d69de2c487659446d5c"
+  },
+  {
+   "name": "recipes/steps_022.json.gz",
+   "bytes": 1890971,
+   "compressed_bytes": 390205,
+   "sha256": "d9a42b8f3bbe4d116d9065479a91f8ca73ca70bb4ef853fa6b67dbd821538328"
+  },
+  {
+   "name": "recipes/steps_023.json.gz",
+   "bytes": 1755127,
+   "compressed_bytes": 368785,
+   "sha256": "5d5e9af735f3d49104f6a7ad05ac4c2aa4caf7aa028f629416da54ed68639247"
+  },
+  {
+   "name": "recipes/steps_024.json.gz",
+   "bytes": 1845898,
+   "compressed_bytes": 380020,
+   "sha256": "b8824db5f805ed499ecc0cebbb7a402fcb3f37a27fc88ceb418f418dc026076a"
+  },
+  {
+   "name": "recipes/steps_025.json.gz",
+   "bytes": 1983818,
+   "compressed_bytes": 416853,
+   "sha256": "af88ef56f9ea0c80f59f96f58d6cb6146f3864a17b1fa878bfa99d865054dfb7"
+  },
+  {
+   "name": "recipes/steps_026.json.gz",
+   "bytes": 1850787,
+   "compressed_bytes": 382275,
+   "sha256": "c712d3ca183fab65fdb7bbc6050df27aca9d10fd3b7c14ea052f2a7f2f6b6aad"
+  },
+  {
+   "name": "recipes/steps_027.json.gz",
+   "bytes": 1903658,
+   "compressed_bytes": 398263,
+   "sha256": "4e066a63593d13450c7e7561afb298b3f21ba3f965ed0898664994886c5d312e"
+  },
+  {
+   "name": "recipes/steps_028.json.gz",
+   "bytes": 1830442,
+   "compressed_bytes": 375739,
+   "sha256": "09b23d2e1e123029949ac2510cad974a7767b1d6749d4513918a0b1c86772dc2"
+  },
+  {
+   "name": "recipes/steps_029.json.gz",
+   "bytes": 1783554,
+   "compressed_bytes": 362918,
+   "sha256": "c8094f628114181a77719dc0b3bb06371dfa99db52c648b5e5458f4e922b827f"
+  },
+  {
+   "name": "recipes/steps_030.json.gz",
+   "bytes": 1849945,
+   "compressed_bytes": 371747,
+   "sha256": "82d4f410c8fc2ff7a39f0ecf30920eab3f66f38e8a78f9475dd1b81bb4c1ad58"
+  },
+  {
+   "name": "recipes/steps_031.json.gz",
+   "bytes": 1836766,
+   "compressed_bytes": 381168,
+   "sha256": "fe669e9ba2979714423c98a39621c62ad94b187c2a75efe1336f455e31518e82"
+  },
+  {
+   "name": "recipes/steps_032.json.gz",
+   "bytes": 2050905,
+   "compressed_bytes": 434390,
+   "sha256": "ca05243e0d7ac30dba492790fc4fcd0954f5c68ea28c7f2848d26f76ba9b0f21"
+  },
+  {
+   "name": "recipes/steps_033.json.gz",
+   "bytes": 1936855,
+   "compressed_bytes": 400401,
+   "sha256": "ba91969aa575b11c97ad08a06b34baeef973314e0e066b875e9ddce642b6978b"
+  },
+  {
+   "name": "recipes/steps_034.json.gz",
+   "bytes": 1947250,
+   "compressed_bytes": 408788,
+   "sha256": "7455d5533dd94ba609beb40434bd55a8e39e1b6120f308a64cc1005dba0aa148"
+  },
+  {
+   "name": "recipes/steps_035.json.gz",
+   "bytes": 1729661,
+   "compressed_bytes": 343992,
+   "sha256": "96be51b1fe9f0c19ee46bf3a5ad80fac5e72ddd279aa9c43bdf07d56e92a202f"
+  },
+  {
+   "name": "recipes/steps_036.json.gz",
+   "bytes": 1650992,
+   "compressed_bytes": 327101,
+   "sha256": "0555a13ff4a25fc3a9db1d2cd54be0ff8b0aefbc5deb63912e22b2af26d3fb6a"
+  },
+  {
+   "name": "recipes/steps_037.json.gz",
+   "bytes": 1726640,
+   "compressed_bytes": 352459,
+   "sha256": "ef0179affcaf4a1eb79b5a7e00e13ecfcc2c5702db0f54692bba50cb102400a9"
+  },
+  {
+   "name": "recipes/steps_038.json.gz",
+   "bytes": 1606859,
+   "compressed_bytes": 318363,
+   "sha256": "05effb151c0cde890a768f2ad3efe427609008ec54c7759ae09bc46057d93401"
+  },
+  {
+   "name": "recipes/steps_039.json.gz",
+   "bytes": 1720174,
+   "compressed_bytes": 350495,
+   "sha256": "e3990287d28ef718709ecb0470c002c83d6bf6b4f4457daca9a619902f60b1c8"
+  },
+  {
+   "name": "recipes/steps_040.json.gz",
+   "bytes": 1758182,
+   "compressed_bytes": 356572,
+   "sha256": "f3033328878d7fd9944ad3a90094d88b66f5361c6f9537e9d3afc2f56838ab5e"
+  },
+  {
+   "name": "recipes/steps_041.json.gz",
+   "bytes": 1787323,
+   "compressed_bytes": 360629,
+   "sha256": "41f91bc663029614dd014f79ed5d71978d3c62bb17d821c2f056ade1363397be"
+  },
+  {
+   "name": "recipes/steps_042.json.gz",
+   "bytes": 1501003,
+   "compressed_bytes": 305567,
+   "sha256": "b4873dc09e5db67e8d01475132268866e1b4563dbefee636e5efbbfa6b38bc56"
+  },
+  {
+   "name": "recipes/steps_043.json.gz",
+   "bytes": 1730815,
+   "compressed_bytes": 346782,
+   "sha256": "e784774d0a31e4bf74b4ecda8ad1c67bba0838b3c746a1033c9d3ea7a15a3315"
+  },
+  {
+   "name": "recipes/steps_044.json.gz",
+   "bytes": 1792040,
+   "compressed_bytes": 364524,
+   "sha256": "7613a6f1bcfce0484ed1fd3a46a77b59eec17271e7d3e5858a6f999af3c9b064"
+  },
+  {
+   "name": "recipes/steps_045.json.gz",
+   "bytes": 1939905,
+   "compressed_bytes": 404802,
+   "sha256": "b826ef32cc9171b9d54fe5072d0e9e3fae4be56c1176ab199c18659b2abfb606"
+  },
+  {
+   "name": "recipes/steps_046.json.gz",
+   "bytes": 1837971,
+   "compressed_bytes": 381761,
+   "sha256": "ebff2a9741f3f5527423bfd3b6d638fab868c44a858f35aedd0a4a77e9907a74"
+  },
+  {
+   "name": "recipes/steps_047.json.gz",
+   "bytes": 1780684,
+   "compressed_bytes": 384679,
+   "sha256": "b2dd1260ca6cbf60ee751bfe3ce5e1709c3e43debc678b123bad1b403dd6eb92"
+  },
+  {
+   "name": "recipes/steps_048.json.gz",
+   "bytes": 1888326,
+   "compressed_bytes": 396528,
+   "sha256": "b425b794bb91f98d15cd1d32bcd3c5e20fa3e1fe65cc0434bd6330899bf45b79"
+  },
+  {
+   "name": "recipes/steps_049.json.gz",
+   "bytes": 1716166,
+   "compressed_bytes": 361251,
+   "sha256": "2a8fc6093c743c56362ef2539234c94800e8da90c5f81193c9be99ed3e00bb33"
+  },
+  {
+   "name": "recipes/steps_050.json.gz",
+   "bytes": 1740767,
+   "compressed_bytes": 362396,
+   "sha256": "1dcdd4011d9aca7b7d48624b5b14486153ec501ddb5bc3246fcf40832590c051"
+  },
+  {
+   "name": "recipes/steps_051.json.gz",
+   "bytes": 1875451,
+   "compressed_bytes": 388836,
+   "sha256": "8b531fd084f73543bdd5458cae431fd885d8aafcfefde5dd16946d1f41a6ddf6"
+  },
+  {
+   "name": "recipes/steps_052.json.gz",
+   "bytes": 2057243,
+   "compressed_bytes": 433085,
+   "sha256": "c1b8a1daf3a08ee8099605ec5a5b206e4f4a461c106decd84da62e306f4a4095"
+  },
+  {
+   "name": "recipes/steps_053.json.gz",
+   "bytes": 1919090,
+   "compressed_bytes": 392601,
+   "sha256": "d916a17176db22218256c73d9c7ed194ec1b8378aeef858067c8256bcc907570"
+  },
+  {
+   "name": "recipes/steps_054.json.gz",
+   "bytes": 1893808,
+   "compressed_bytes": 396895,
+   "sha256": "dd3b86637ce29fb3fceb5f489a7f0b9fdd806a94c93479c26a83e51484ad5e7c"
+  },
+  {
+   "name": "recipes/steps_055.json.gz",
+   "bytes": 1901979,
+   "compressed_bytes": 389817,
+   "sha256": "d0327e6ca2b196ba77b9e3d86dc8a2b64ded19ae82c176cba6ffc7c39ff9d006"
+  },
+  {
+   "name": "recipes/steps_056.json.gz",
+   "bytes": 1981914,
+   "compressed_bytes": 425134,
+   "sha256": "31be402843967ce2b2925f18a465ca0caf0316b636d874527488cfcff82addff"
+  },
+  {
+   "name": "recipes/steps_057.json.gz",
+   "bytes": 1996942,
+   "compressed_bytes": 420505,
+   "sha256": "ea224824a6a3c797e297bf79a67e27a86c26fa25e216dac6d55facc01c763269"
+  },
+  {
+   "name": "recipes/steps_058.json.gz",
+   "bytes": 1902680,
+   "compressed_bytes": 404757,
+   "sha256": "53a4ce29c67c5b352eff244a302434ddd195ee7ad74cc8edd3d02efce85a0b27"
+  },
+  {
+   "name": "recipes/steps_059.json.gz",
+   "bytes": 2022584,
+   "compressed_bytes": 428351,
+   "sha256": "b0d14aefccccbf5e560df4bf9cda403d2817b1f5ce530b174eb14fe1665760bd"
+  },
+  {
+   "name": "recipes/steps_060.json.gz",
+   "bytes": 1361031,
+   "compressed_bytes": 293409,
+   "sha256": "899923cb5c29d26f69eb34760dfed9db1bffa6efe7fcf8631db32e76ccb37507"
+  }
+ ]
+}
