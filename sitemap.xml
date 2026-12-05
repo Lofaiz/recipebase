@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  RecipeBase использует hash-маршруты (#/dish/..., #/recipe/..., #/knowledge/...).
+  Фрагмент URL не передаётся на сервер и не индексируется поисковиками как
+  отдельная страница, поэтому в sitemap включена только главная. Динамические
+  экраны (блюдо, рецепт, знания) по той же причине здесь не перечислены.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://lofaiz.github.io/recipebase/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

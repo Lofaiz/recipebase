@@ -1,0 +1,6 @@
+# RecipeBase: приложение на hash-маршрутах, отдельные экраны поисковикам недоступны.
+# Закрывать нечего — индексируется только оболочка приложения.
+User-agent: *
+Allow: /
+
+Sitemap: https://lofaiz.github.io/recipebase/sitemap.xml
